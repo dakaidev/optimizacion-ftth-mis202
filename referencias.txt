@@ -1,0 +1,25 @@
+Grötschel, M., Raack, C., Werner, A.: Towards optimizing the deployment of optical access networks. EURO J. Comput. Optim. 2, 17–53 (2014). https://doi.org/10.1007/s13675-013-0016-x
+Kim, Y., Lee, Y., Han, J.: A splitter location–allocation problem in designing fiber optic access networks. Eur. J. Oper. Res. 210, 425–435 (2011). https://doi.org/10.1016/j.ejor.2010.10.003
+Chardy, M., Costa, M.-C., Faye, A., Trampont, M.: Optimizing splitter and fiber location in a multilevel optical FTTH network. Eur. J. Oper. Res. 222, 430–440 (2012). https://doi.org/10.1016/j.ejor.2012.05.024
+Eira, A., Pedro, J., Pires, J.: Optimized design of multistage passive optical networks. J. Opt. Commun. Netw. 4, 402–411 (2012). https://doi.org/10.1364/JOCN.4.000402
+Żotkiewicz, M., Mycek, M., Tomaszewski, A.: Profitable areas in large-scale FTTH network optimization. Telecommun. Syst. 61, 591–608 (2016). https://doi.org/10.1007/s11235-015-0016-7
+Mycek, M., Pióro, M., Żotkiewicz, M.: MIP model for efficient dimensioning of real-world FTTH trees. Telecommun. Syst. 68, 239–258 (2018). https://doi.org/10.1007/s11235-017-0390-4
+Agarwal, Y.K., Jayaswal, S.: Fiber-to-the-home passive optical distribution network design: A new formulation and valid inequalities using polar duality. Networks 86 (2025). https://doi.org/10.1002/net.22274
+Bley, A., Ljubić, I., Maurer, O.: Lagrangian decompositions for the two-level FTTx network design problem. EURO J. Comput. Optim. 1, 221–252 (2013). https://doi.org/10.1007/s13675-013-0014-z
+Hervet, C., Faye, A., Costa, M.-C., Chardy, M., Francfort, S.: Solving the two-stage robust FTTH network design problem under demand uncertainty. Electron. Notes Discrete Math. 41, 335–342 (2013). https://doi.org/10.1016/j.endm.2013.05.110
+Al Romaithi, K., Ouali, A., Poon, K., Kong, P.Y., Lee, B.S.: Optimization of multilayer design for FTTH networks based on geographical information. In: IEEE IEEM, pp. 969–973 (2020). https://doi.org/10.1109/IEEM45057.2020.9309831
+Dias, L.P., dos Santos, A.F., Pereira, H.A., Almeida Jr., R.C.A., Giozza, W.F., de Sousa Jr., R.T., Assis, K.D.R.: Evolutionary strategy for practical design of passive optical networks. Photonics 9, 278 (2022). https://doi.org/10.3390/photonics9050278
+Wahyudiono, P.H., Indrapriyatna, A.S., Panessai, I.Y., Sabah, N., Yani, A., Manaf, A., Iksan, N.: Optimizing ODP device placement on FTTH network using genetic algorithms. IJCCS 17, 383–394 (2023). https://doi.org/10.22146/ijccs.84358
+Alkhajeh, S., Gabor, A., Ouali, A., Poon, K., Elbassioni, K.: An efficient integer programming model for FTTH networks design. In: Proceedings of ICICT 2022, Springer (2023). https://doi.org/10.1007/978-981-19-2397-5_52
+Akhtar, M.S., Biswas, P., Adhya, A.: An ILP-based CapEx and OpEx efficient multi-stage TDM/TWDM PON design methodology. Opt. Fiber Technol. 46, 205–214 (2018). https://www.sciencedirect.com/science/article/abs/pii/S1068520018303274
+Jonker, R., Volgenant, A.: A shortest augmenting path algorithm for dense and sparse linear assignment problems. Computing 38, 325–340 (1987). https://doi.org/10.1007/BF02278710
+Crouse, D.F.: On implementing 2D rectangular assignment algorithms. IEEE Trans. Aerosp. Electron. Syst. 52, 1679–1696 (2016). https://doi.org/10.1109/TAES.2016.140952
+Huangfu, Q., Hall, J.A.J.: Parallelizing the dual revised simplex method. Math. Program. Comput. 10, 119–142 (2018). https://doi.org/10.1007/s12532-017-0130-5
+Kirkpatrick, S., Gelatt, C.D., Vecchi, M.P.: Optimization by simulated annealing. Science 220, 671–680 (1983). https://doi.org/10.1126/science.220.4598.671
+Eiben, A.E., Smith, J.E.: Introduction to Evolutionary Computing. 2nd edn. Springer (2015). https://doi.org/10.1007/978-3-662-44874-8
+Deb, K., Pratap, A., Agarwal, S., Meyarivan, T.: A fast and elitist multiobjective genetic algorithm: NSGA-II. IEEE Trans. Evol. Comput. 6, 182–197 (2002). https://doi.org/10.1109/4235.996017
+Zitzler, E., Thiele, L.: Multiobjective evolutionary algorithms: A comparative case study and the strength Pareto approach. IEEE Trans. Evol. Comput. 3, 257–271 (1999). https://doi.org/10.1109/4235.797969
+Beiranvand, V., Hare, W., Lucet, Y.: Best practices for comparing optimization algorithms. Optim. Eng. 18, 815–848 (2017). https://doi.org/10.1007/s11081-017-9366-1
+Akiba, T., Sano, S., Yanase, T., Ohta, T., Koyama, M.: Optuna: A next-generation hyperparameter optimization framework. In: KDD, pp. 2623–2631 (2019). https://doi.org/10.1145/3292500.3330701
+Dijkstra, E.W.: A note on two problems in connexion with graphs. Numer. Math. 1, 269–271 (1959). https://doi.org/10.1007/BF01386390
+Birge, J.R., Louveaux, F.: Introduction to Stochastic Programming. 2nd edn. Springer (2011). https://doi.org/10.1007/978-1-4614-0237-4
